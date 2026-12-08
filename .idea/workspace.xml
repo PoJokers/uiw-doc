@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="82f15766-dc64-4cf9-b139-e483793952fd" name="Changes" comment="v1.2" />
+    <list default="true" id="82f15766-dc64-4cf9-b139-e483793952fd" name="Changes" comment="v1.2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/cssMode-JvF5fSCo.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/cssMode-JvF5fSCo.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/htmlMode-BvgpOJQ0.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/htmlMode-BvgpOJQ0.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-COWc2G22.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/index-COWc2G22.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/jsonMode-6Cg6EEP2.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/jsonMode-6Cg6EEP2.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/tsMode-Bq85YWYw.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/tsMode-Bq85YWYw.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/vs-cnkcESrl.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/vs-cnkcESrl.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,14 +22,20 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="pages" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "PoJokers"
+  }
+}]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "https://github.com/PoJokers/uiw.github.io.git",
+    "url": "https://github.com/PoJokers/uiw-doc.git",
     "accountId": "e2dcca4a-38bd-4570-a89d-a4737aa93093"
   }
 }]]></component>
@@ -37,7 +52,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "pages",
+    "git-widget-placeholder": "pagesv1.2",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -62,7 +77,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796692693594</updated>
-      <workItem from="1796692695169" duration="591000" />
+      <workItem from="1796692695169" duration="1466000" />
     </task>
     <task id="LOCAL-00001" summary="v1.2">
       <option name="closed" value="true" />
@@ -72,11 +87,30 @@
       <option name="project" value="LOCAL" />
       <updated>1796693176745</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="v1.2">
+      <option name="closed" value="true" />
+      <created>1796693417611</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796693417611</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="v1.2" />
